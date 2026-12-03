@@ -1,0 +1,76 @@
+*{
+ box-sizing: border-box;
+}
+h2{
+    color:black;
+    font-size:52px;
+    display: flex;
+    justify-content: center;
+
+}
+main,
+form{
+    margin:0 auto ;
+    max-width:none;
+    width:100%;
+}
+fieldset{
+     width: 100%;
+     flex:1;
+     border-radius: 12px;
+     min-width: 0 ;
+     margin: 0 0 16px;
+     border-color: blueviolet;
+}
+fieldset:hover{
+    border-color: hotpink;
+}
+    
+   legend{
+    color:black;
+    background-color: rgb(171, 121, 217);
+   padding: 0 8px;
+   font-weight: 600;
+    border-radius: 6px;
+  }
+   .small{
+    margin-left: 108px;
+    font-size: 14px;
+    font-weight: lighter;
+    opacity: 65%;
+   }
+   .input{
+    display:flow-root;
+    justify-content: center;
+    box-sizing: border-box;
+    margin-bottom: 14px;
+   }
+   body{
+    background-color: whitesmoke;
+    padding: 24px 16px;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+   }
+
+#last input[type="submit"],
+#last input[type="reset"],
+#last input[type="button"] {
+    cursor: pointer;
+}
+
+#last input[type="submit"]:hover,
+#last input[type="reset"]:hover,
+#last input[type="button"]:hover {
+    
+    background-color: rgb(126, 40, 93); 
+}
+ 
+.input select:hover{
+    cursor:pointer;
+}
+
+
+     
+    
+     

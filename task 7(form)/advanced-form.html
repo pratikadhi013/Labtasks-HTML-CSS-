@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced-form</title>
+    <link rel="stylesheet" href="advanced-form.css">
+</head>
+
+<body>
+    <header>
+        <h2>🎓Student's Registration Form</h2>
+    </header>
+    <main>
+        <form>
+            <fieldset>
+                <legend>📃Basic Inputs</legend>
+                <div class="input">
+                    <label for="name">🙋🏽Full Name:</label>  
+
+                        <input id="name" type="text" placeholder="Enter your full name" name="Full Name" required> <br>
+                        <span class="small"><small>Required*</small> </span> <br>
+                
+                </div>
+
+                <div class="input">
+                    <label for="password">🔒Password:</label>
+                        <input id="password" type="password" type="hidden" placeholder="Enter a secure password" name="Password"
+                            minlength="6" required><br>
+                        <span class="small"><small> Required. Use at least 6 characters</small></span><br>
+                    </div>
+                </div>
+                <div class="input">
+                    <label for=email>📧E-Mail:</label>
+
+                        <input id="email" type="email" placeholder="example@gmail.com" name="E-Mail" required><br>
+                        <span class="small"><small> Enter a valid email adress</small></span><br>
+                    </div>
+                </div>
+
+                <div class="input">
+                    <label for="age">📎Age:</label>
+
+                        <input type="number" id="age" name="Age" placeholder="Enter your age" required><br>
+                        <span class="small"> <small>Enter your age in number.</small></span><br>
+                    </div>
+                </div>
+
+                <div class="input">
+                    <label for="phone-number">☎️Ph Number:</label>
+
+                        <input id="phone-number" type="number" name="Ph number" placeholder="98********"
+                            minlength="10" required><br>
+                        <span class="small"> <small>Enter your phone number.</small></span><br>
+
+                    </div>
+                </div>
+
+                <div class="input">
+                    <label for="portfolio url">🔗Portfolio URL:</label>
+
+                        <input id="portfolio url" type="url" placeholder="Portfolio's URL" name="Portfolio URL"
+                            required><br>
+                        <span class="small"><small>Enter your portfolio URL</small></span>
+                    </div>
+
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend> 📝Advanced Form Elements</legend>
+                <div class="input">
+                    <label for="gender">🚹Gender:</label>
+
+                        <input id="gender" type="radio" name="gender" value="male"> Male </input>
+                        <input id="gender" type="radio" name="gender" value="female">Female
+                        <input id="gender" type="radio" name="gender" value="prefer not to say">Prefer not to say <br>
+                    </div>
+                </div>
+                <div class="input">
+                    <label for="skills">🎭Skills:</label><br>
+
+                        <input id="skills" type="checkbox" value="HTML">HTML
+                        <input id="skills" type="checkbox" value="css"> CSS
+                        <input id="skills" type="checkbox" value="JavaScript"> JavaScript<br>
+                         <small> You can choose more than 1 skill</small></span><br>
+                    </div>
+                </div>
+
+                <div class="input">
+                    <label for="course level">📚Course Level:</label>
+
+                    <select>
+                        <option>Beginner</option>
+                        <option>Intermediate</option>
+                        <option>Professional</option>
+                    </select><br>
+                </div>
+                </div>
+                <div class="input">
+                    <label for="aboutyou">🤺About You:</label><br>
+                        <textarea id="aboutyou" name="About You" placeholder="Write a short introduction" cols="45"
+                            rows="3"></textarea><br>
+                    </div>
+                </div>
+                <div class="input">
+                    <label for="assignment">📋Upload assignments:</label>
+                    <input id="assignment" name="assignment" type="file" accept=".pdf,.doc,.docx,.png,.jpg" required><br>
+
+                </div>
+                <div class="input">
+                    <label for="assignment-id" style="background-color:rgb(131, 131, 255);">🤐Hidden Input:</label>
+
+                    <input type="hidden" name="assignment-id" value="assignment id" style="background-color:blue;">assignment_id=HTML5    
+                     <small style="opacity:65%; "  > (this is made by hidden input)</small><br>
+
+                </div>
+                <div class="input">
+                    <label for="sub-date">📅Date Of Submission:</label>
+                    <input id="sub-date" type="date" required><br>
+                </div>
+                 <div class="input">
+                    <label for="satlvl">😊Satisfaction level:</label>
+                    <input id="satlvl" type="range" required min="0" max="10" value="5">
+                    <output id="satlvl-out">5</output>
+                    <script> 
+                        let satisfactionLevel = document.getElementById("satlvl");
+            let satisfactionLevelOut = document.getElementById("satlvl-out");
+            satisfactionLevel.addEventListener("input", function(){
+                satisfactionLevelOut.value = satisfactionLevel.value;
+            })
+          </script><br>
+          <div class="input">
+            <label for="color">🎨Favorite Theme color:</label>
+            <input id="color" name="color" type="color" required value="violet">
+            <small style="opacity: 65%;"> (choose the color you would like for your website.)</small>
+
+          </div>
+        
+                </div>
+            </fieldset>
+
+            <fieldset id="last">
+                <legend>🔘Form Buttons</legend>
+                <div>
+                    <label for="submit"> </label>
+                    <input id="submit"  name="submit" type="submit" value="✅Submit">
+                    <label for="reset"></label>
+                    <input id="reset" name="reset" type="reset" value="🔄️Reset ">
+                    <label for="button"></label>
+                    <input id="button" name="button" type="button" value="▶️Button">
+                </div><br>
+            </fieldset>
+
+        </form>
+    </main>
+</body>
+
+</html>
